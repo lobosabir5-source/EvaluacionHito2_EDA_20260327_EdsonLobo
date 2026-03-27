@@ -65,3 +65,7 @@ Para ejecutarlo:
 ## Nota
 
 El programa utiliza `getline` para poder ingresar nombres completos (con espacios), lo que hace más cómodo el uso para el usuario.
+
+
+
+Trabajo realizado por Edson Lobo
