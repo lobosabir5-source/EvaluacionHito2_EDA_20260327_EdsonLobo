@@ -69,3 +69,4 @@ El programa utiliza `getline` para poder ingresar nombres completos (con espacio
 
 
 Trabajo realizado por Edson Lobo
+Sistema funcionando correctamente :)
